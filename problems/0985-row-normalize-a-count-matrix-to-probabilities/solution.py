@@ -6,4 +6,6 @@ def row_normalize(counts: list[list[float]]) -> list[list[float]]:
     # Return a row-stochastic probability matrix as a list of lists
     # Edge cases: 0 matrix; row of 0's
     counts_mat = np.array(counts)
-    return (counts / (np.sum(counts, axis=1, keepdims=True) + 1e-14)).tolist()
+    row_sum = np.sum(counts_mat, axis=1, keepdims=True)
+    row_sum[row_sum == 0] = 1
+    return (counts_mat / row_sum).tolist()
