@@ -2,9 +2,9 @@ import numpy as np
 
 def matrix_image(A):
     # Return the column space of A as a numpy matrix
-    # Edge cases: 0's as pivots; zero matrix; zero vector; 
+    # Edge cases: 0's as pivots; zero matrix;
     tol = 1e-10
-    A_int = A.copy()
+    A_original = A.copy()
     A = A.astype(float)
     n_rows, n_cols = A.shape
     pivot_row = 0
@@ -18,4 +18,4 @@ def matrix_image(A):
             A[row,:] -= (A[row,col] / A[pivot_row,col]) * A[pivot_row,:]
         pivot_row += 1
         columns.append(col)
-    return A_int[:, columns]
+    return A_original[:, columns]
