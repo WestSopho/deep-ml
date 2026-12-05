@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T20:58:33.719Z",
+  "generated_at": "2026-12-05T18:26:30.273Z",
   "items": {
     "problem:121": {
       "kind": "problem",
@@ -455,6 +455,45 @@
       "last_pushed_at": "2026-12-03T14:24:13.172Z",
       "language": "python",
       "lines": 12
+    },
+    "problem:1270": {
+      "kind": "problem",
+      "id": "1270",
+      "title": "Tensor Puzzle: Outer Product via Broadcasting",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1270",
+      "path": "problems/1270-tensor-puzzle-outer-product-via-broadcasting",
+      "first_solved_at": "2026-12-05T16:36:13.077Z",
+      "last_pushed_at": "2026-12-05T16:36:13.077Z",
+      "language": "python",
+      "lines": 9
+    },
+    "problem:57": {
+      "kind": "problem",
+      "id": "57",
+      "title": "Gauss-Seidel Method for Solving Linear Systems",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/57",
+      "path": "problems/0057-gauss-seidel-method-for-solving-linear-systems",
+      "first_solved_at": "2026-12-05T17:44:53.496Z",
+      "last_pushed_at": "2026-12-05T17:44:53.496Z",
+      "language": "python",
+      "lines": 11
+    },
+    "problem:119": {
+      "kind": "problem",
+      "id": "119",
+      "title": "Solve System of Linear Equations Using Cramer's Rule",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/119",
+      "path": "problems/0119-solve-system-of-linear-equations-using-cramer-s-rule",
+      "first_solved_at": "2026-12-05T18:06:34.442Z",
+      "last_pushed_at": "2026-12-05T18:06:34.442Z",
+      "language": "python",
+      "lines": 16
     }
   }
 }
