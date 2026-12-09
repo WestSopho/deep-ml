@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T18:26:30.273Z",
+  "generated_at": "2026-12-11T18:16:59.349Z",
   "items": {
     "problem:121": {
       "kind": "problem",
@@ -494,6 +494,45 @@
       "last_pushed_at": "2026-12-05T18:06:34.442Z",
       "language": "python",
       "lines": 16
+    },
+    "problem:63": {
+      "kind": "problem",
+      "id": "63",
+      "title": "Implement the Conjugate Gradient Method for Solving Linear Systems",
+      "difficulty": "hard",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/63",
+      "path": "problems/0063-implement-the-conjugate-gradient-method-for-solving-linear-systems",
+      "first_solved_at": "2026-12-09T13:30:54.319Z",
+      "last_pushed_at": "2026-12-09T13:30:54.319Z",
+      "language": "python",
+      "lines": 30
+    },
+    "problem:66": {
+      "kind": "problem",
+      "id": "66",
+      "title": "Implement Orthogonal Projection of a Vector onto a Line",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/66",
+      "path": "problems/0066-implement-orthogonal-projection-of-a-vector-onto-a-line",
+      "first_solved_at": "2026-12-09T14:16:48.240Z",
+      "last_pushed_at": "2026-12-09T14:16:48.240Z",
+      "language": "python",
+      "lines": 16
+    },
+    "problem:117": {
+      "kind": "problem",
+      "id": "117",
+      "title": "Compute Orthonormal Basis for 2D Vectors",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/117",
+      "path": "problems/0117-compute-orthonormal-basis-for-2d-vectors",
+      "first_solved_at": "2026-12-09T20:54:51.073Z",
+      "last_pushed_at": "2026-12-09T20:54:51.073Z",
+      "language": "python",
+      "lines": 22
     }
   }
 }
