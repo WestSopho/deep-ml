@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**43** solved · 42 problems · 0 labs · 0 math · 1 intuition
+**44** solved · 42 problems · 0 labs · 0 math · 2 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -60,6 +60,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [How much does it stretch?](https://www.deep-ml.com/intuition/how-much-stretch) | easy | 2026-11-24 | [solution](intuition/how-much-stretch-how-much-does-it-stretch) |
+| [The shadow](https://www.deep-ml.com/intuition/the-shadow) | easy | 2026-12-12 | [solution](intuition/the-shadow-the-shadow) |
 
 ---
 
