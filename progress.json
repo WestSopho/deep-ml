@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T13:20:16.317Z",
+  "generated_at": "2026-12-25T01:38:35.778Z",
   "items": {
     "problem:121": {
       "kind": "problem",
@@ -585,6 +585,32 @@
       "last_pushed_at": "2026-12-12T13:20:14.580Z",
       "language": "python",
       "lines": 19
+    },
+    "problem:333": {
+      "kind": "problem",
+      "id": "333",
+      "title": "LU Decomposition of a Square Matrix",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/333",
+      "path": "problems/0333-lu-decomposition-of-a-square-matrix",
+      "first_solved_at": "2026-12-24T14:32:15.554Z",
+      "last_pushed_at": "2026-12-24T14:32:15.554Z",
+      "language": "python",
+      "lines": 24
+    },
+    "problem:332": {
+      "kind": "problem",
+      "id": "332",
+      "title": "Check if Matrix is Positive Definite",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/332",
+      "path": "problems/0332-check-if-matrix-is-positive-definite",
+      "first_solved_at": "2026-12-24T20:06:33.643Z",
+      "last_pushed_at": "2026-12-24T20:06:33.643Z",
+      "language": "python",
+      "lines": 20
     }
   }
 }
