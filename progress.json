@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T01:38:35.778Z",
+  "generated_at": "2026-12-28T20:27:32.775Z",
   "items": {
     "problem:121": {
       "kind": "problem",
@@ -611,6 +611,32 @@
       "last_pushed_at": "2026-12-24T20:06:33.643Z",
       "language": "python",
       "lines": 20
+    },
+    "problem:872": {
+      "kind": "problem",
+      "id": "872",
+      "title": "Truncated SVD Rank-r Approximation of Weight Updates",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/872",
+      "path": "problems/0872-truncated-svd-rank-r-approximation-of-weight-updates",
+      "first_solved_at": "2026-12-28T14:31:27.151Z",
+      "last_pushed_at": "2026-12-28T14:31:27.151Z",
+      "language": "python",
+      "lines": 22
+    },
+    "problem:10": {
+      "kind": "problem",
+      "id": "10",
+      "title": "Calculate Covariance Matrix",
+      "difficulty": "easy",
+      "category": "Statistics",
+      "url": "https://www.deep-ml.com/problems/10",
+      "path": "problems/0010-calculate-covariance-matrix",
+      "first_solved_at": "2026-12-28T19:31:51.633Z",
+      "last_pushed_at": "2026-12-28T19:31:51.633Z",
+      "language": "python",
+      "lines": 10
     }
   }
 }
